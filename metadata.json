@@ -1,0 +1,6 @@
+{
+  "name": "AI Football Predictor",
+  "description": "Football match prediction aggregated and analyzed by Gemini AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
